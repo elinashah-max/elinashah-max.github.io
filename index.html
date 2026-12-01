@@ -214,20 +214,16 @@
       box-shadow: var(--shadow);
     }
 
-    .profile-initials {
-      width: 130px;
-      height: 130px;
-      display: grid;
-      place-items: center;
-      margin-bottom: 30px;
-      border-radius: 34px;
-      background: linear-gradient(135deg, var(--blue), var(--pink));
-      color: var(--white);
-      font-size: 3rem;
-      font-weight: 900;
-      letter-spacing: -0.08em;
-      transform: rotate(-4deg);
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      object-position: center 35%;
+      margin-bottom: 24px;
+      border-radius: 24px;
     }
+
+    section[id] { scroll-margin-top: 100px; }
 
     .profile-card h2 {
       color: var(--navy);
@@ -527,8 +523,13 @@
 
     @media (max-width: 850px) {
       .nav-links {
-        display: none;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px 14px;
+        font-size: .85rem;
       }
+
+      .nav-content { gap: 14px; padding-block: 10px; }
 
       .hero-grid,
       .section-heading,
@@ -589,7 +590,7 @@
 </head>
 
 <body>
-  <nav>
+  <nav aria-label="Portfolio sections">
     <div class="container nav-content">
       <a class="logo" href="#home">ES<span>.</span></a>
 
@@ -627,7 +628,7 @@
         </div>
 
         <aside class="profile-card">
-          <div class="profile-initials">ES</div>
+          <img class="profile-photo" src="yjaccm-84.jpg" alt="Elina Shah" width="180" height="180">
 
           <h2>Business-minded. Data-driven. People-focused.</h2>
 
@@ -881,14 +882,16 @@
             technology.
           </p>
 
-          <!-- Replace the link below with your real LinkedIn URL. -->
           <a
             class="button"
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/elina-shah1"
             target="_blank"
             rel="noopener noreferrer"
           >
             Connect on LinkedIn
+          </a>
+          <a class="button" href="https://github.com/elinashah-max" target="_blank" rel="noopener noreferrer">
+            View GitHub profile
           </a>
         </div>
       </div>
